@@ -15,6 +15,11 @@ export const localeContentTargets = {
     "complex-product-configuration-platform": { en: "complex-product-configuration-platform", es: "complex-product-configuration-platform", hi: "complex-product-configuration-platform" },
   },
   writing: {
+    "build-something-you-own": {
+      en: "build-something-you-own",
+      es: "build-something-you-own",
+      hi: "build-something-you-own",
+    },
     "were-all-builders-now": {
       en: "were-all-builders-now",
       es: "were-all-builders-now",
